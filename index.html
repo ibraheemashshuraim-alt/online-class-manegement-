@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+<html lang="ur" dir="ltr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Class Management - Computer & Quran</title>
+    <meta name="description" content="Behtareen online classes Computer aur Quran ki taleem ke liye.">
+    <link rel="stylesheet" href="style.css">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&family=Amiri:wght@400;700&display=swap"
+        rel="stylesheet">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+
+    <!-- Header / Navbar -->
+    <header class="navbar">
+        <div class="container nav-content">
+            <a href="#" class="logo">
+                <i class="fa-solid fa-graduation-cap"></i>
+                <span>Edu<span class="highlight">Glow</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#computer-classes">Computer Classes</a>
+                <a href="#quran-classes">Quran Classes</a>
+                <a href="#contact" class="btn btn-primary">Rabta Karein</a>
+            </nav>
+            <div class="mobile-menu-btn">
+                <i class="fa-solid fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-bg">
+            <img src="assets/images/hero_image.png" alt="Hero Background">
+            <div class="hero-overlay"></div>
+        </div>
+        <div class="container hero-content">
+            <h1 class="hero-title reveal">Online Class Management<br><span class="highlight">Computer</span> Aur <span
+                    class="highlight-islamic">Quran</span> Ki Behtareen Classes</h1>
+            <p class="hero-subtitle reveal delay-1">Mahir asatza ke sath apne ilm mein izafa karein. Jadid technology
+                aur deeni taleem ek hi platform par.</p>
+            <div class="hero-buttons reveal delay-2">
+                <a href="#computer-classes" class="btn btn-primary">Computer Seekhein</a>
+                <a href="#quran-classes" class="btn btn-secondary">Quran Parhein</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Computer Classes Section -->
+    <section id="computer-classes" class="section tech-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Computer <span class="highlight">Classes</span></h2>
+                <p>Naye daur ke takazon ke mutabiq jadid courses.</p>
+            </div>
+
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card tech-card reveal">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/ai_tools.png" alt="AI Tools Mastery" class="course-img">
+                        <div class="card-badge">Advanced</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>AI Tools Mastery</h3>
+                        <p>Samjhein aur maharat hasil karein jadid AI tools mein. Apne kaam ko tezi aur behtari se karne
+                            ke naye tareeqay shamil hain.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-outline btn-details" data-course="ai">Tafseel Dekhein</button>
+                            <button class="btn btn-primary btn-admission" data-type="computer"
+                                data-course-title="AI Tools Mastery" style="padding: 10px 20px;">Dakhla Lein</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card tech-card reveal delay-1">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/web_dev.png" alt="Web Based Software Course" class="course-img">
+                        <div class="card-badge">Intermediate</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Web Based Software Course</h3>
+                        <p>Mukammal web development aur software design course. Website banana aur usko manage karna
+                            seekhein.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-outline btn-details" data-course="web">Tafseel Dekhein</button>
+                            <button class="btn btn-primary btn-admission" data-type="computer"
+                                data-course-title="Web Based Software" style="padding: 10px 20px;">Dakhla Lein</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card tech-card reveal delay-2">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/basic_computer.png" alt="Basic Computer Course" class="course-img">
+                        <div class="card-badge">Beginner</div>
+                    </div>
+                    <div class="card-content">
+                        <h3>Basic Computer Course</h3>
+                        <p>Computer ki bunyadi maloomat aur istemal. Word, Excel, aur internet chalane ki mukammal
+                            training.</p>
+                        <div style="display: flex; gap: 10px; margin-top: 15px;">
+                            <button class="btn btn-outline btn-details" data-course="basic">Tafseel Dekhein</button>
+                            <button class="btn btn-primary btn-admission" data-type="computer"
+                                data-course-title="Basic Computer" style="padding: 10px 20px;">Dakhla Lein</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quran Classes Section -->
+    <section id="quran-classes" class="section islamic-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2>Quran <span class="highlight-islamic">Classes</span></h2>
+                <p>Noor-e-Hidayat aur rohani sakoon ke liye deeni talem.</p>
+            </div>
+
+            <div class="course-grid">
+                <!-- Course 1 -->
+                <div class="course-card islamic-card reveal">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/quran_nazra.png" alt="Nazra Quran" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="arabic-font">Nazra Quran</h3>
+                        <p>Tajweed ke sath Quran pak sahi makharij se parhna seekhein. Mahir qari aur qariya ki nigrani
+                            mein.</p>
+                        <button class="btn btn-islamic-outline btn-admission" data-type="quran"
+                            data-course-title="Nazra Quran">Dakhla
+                            Lein</button>
+                    </div>
+                </div>
+
+                <!-- Course 2 -->
+                <div class="course-card islamic-card reveal delay-1">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/quran_hifz.png" alt="Hifz Quran" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="arabic-font">Hifz Quran</h3>
+                        <p>Quran pak hifz karne ki behtareen aur asaan classes. Pakiza mahol mein bachon ko hafiz
+                            banayen.</p>
+                        <button class="btn btn-islamic-outline btn-admission" data-type="quran"
+                            data-course-title="Hifz Quran">Dakhla
+                            Lein</button>
+                    </div>
+                </div>
+
+                <!-- Course 3 -->
+                <div class="course-card islamic-card reveal delay-2">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/noorani_qaida.png" alt="Noorani Qaida" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="arabic-font">Noorani Qaida</h3>
+                        <p>Bacchon aur badon ke liye pehli manzil. Bunyadi qaida se arabi huroof aur unki awazon ki
+                            pehchan.</p>
+                        <button class="btn btn-islamic-outline btn-admission" data-type="quran"
+                            data-course-title="Noorani Qaida">Dakhla
+                            Lein</button>
+                    </div>
+                </div>
+
+                <!-- Course 4 -->
+                <div class="course-card islamic-card reveal delay-1">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/masnoon_duain.png" alt="Masnoon Duain" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="arabic-font">Masnoon Duain</h3>
+                        <p>Rozmarra zindagi ki masnoon duain aur azkar. Sunnat ke mutabiq zindagi guzarne ka tarika
+                            seekhein.</p>
+                        <button class="btn btn-islamic-outline btn-admission" data-type="quran"
+                            data-course-title="Masnoon Duain">Dakhla
+                            Lein</button>
+                    </div>
+                </div>
+
+                <!-- Course 5 -->
+                <div class="course-card islamic-card reveal delay-2">
+                    <div class="card-img-wrapper">
+                        <img src="assets/images/hadeesein.png" alt="Hadees Classes" class="course-img">
+                    </div>
+                    <div class="card-content">
+                        <h3 class="arabic-font">Hadeesein (Ahadees)</h3>
+                        <p>Sahi ahadees ka mutaliya aur sabaq amoze kisse. Akhlaq o kirdar ki tameer ke liye rehnumai.
+                        </p>
+                        <button class="btn btn-islamic-outline btn-admission" data-type="quran"
+                            data-course-title="Hadeesein">Dakhla
+                            Lein</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container footer-content">
+            <div class="footer-info">
+                <a href="#" class="logo">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                    <span>Edu<span class="highlight">Glow</span></span>
+                </a>
+                <p>Computer aur Quran ki behtareen online classes aapki dahliz par. Hamara maqsad miyari taleem faraham
+                    karna hai.</p>
+            </div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="#computer-classes">Computer Courses</a>
+                <a href="#quran-classes">Quran Classes</a>
+            </div>
+            <div class="footer-contact">
+                <h3>Rabta Karein</h3>
+                <p><i class="fa-solid fa-envelope"></i> info@eduglow.example.com</p>
+                <p><i class="fa-solid fa-phone"></i> +92 300 1234567</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 EduGlow Online Classes. Sab huqooq mehfooz hain.</p>
+        </div>
+    </footer>
+
+    <!-- Course Details Modal -->
+    <div id="course-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-btn" id="close-course-modal">&times;</span>
+            <div class="modal-header">
+                <h2 id="modal-course-title">Course Title</h2>
+                <span class="badge" id="modal-course-badge">Level</span>
+            </div>
+            <div class="modal-body">
+                <img id="modal-course-img" src="" alt="Course Image">
+                <div class="course-description">
+                    <p id="modal-course-desc">Course detailed description goes here.</p>
+                    <div id="modal-course-features" class="features-list">
+                        <!-- Features will be injected here via JS -->
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn-primary btn-admission" id="modal-dakhla-btn">Is Course Mein Dakhla Lein</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Computer Admission Form Modal -->
+    <div id="admission-modal-computer" class="modal">
+        <div class="modal-content form-content">
+            <span class="close-btn close-admission-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Computer Classes <span class="highlight">(Dakhla)</span></h2>
+                <p>Neechay di gayi maloomat durust tareeqay se bharein.</p>
+            </div>
+            <div class="modal-body">
+                <form class="admission-form">
+                    <div class="form-group">
+                        <label>Mukkamal Naam (Full Name)</label>
+                        <input type="text" name="name" required placeholder="Umar Ali">
+                    </div>
+                    <div class="form-group">
+                        <label>Tareekh-e-Paidaish (DOB)</label>
+                        <input type="date" name="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone" required placeholder="0300 1234567">
+                    </div>
+                    <div class="form-group">
+                        <label>Course Muntakhib Karein (Select Course)</label>
+                        <select class="course-select" name="course" required>
+                            <option value="" disabled selected>Course chunein...</option>
+                            <option value="AI Tools Mastery">AI Tools Mastery</option>
+                            <option value="Web Based Software">Web Based Software</option>
+                            <option value="Basic Computer">Basic Computer</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary submit-btn">Dakhla Bhejein (Submit)</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Quran Admission Form Modal -->
+    <div id="admission-modal-quran" class="modal">
+        <div class="modal-content form-content islamic-card">
+            <span class="close-btn close-admission-modal">&times;</span>
+            <div class="modal-header">
+                <h2>Quran Classes <span class="highlight-islamic">(Dakhla)</span></h2>
+                <p>Neechay di gayi maloomat durust tareeqay se bharein.</p>
+            </div>
+            <div class="modal-body">
+                <form class="admission-form">
+                    <div class="form-group">
+                        <label>Mukkamal Naam (Full Name)</label>
+                        <input type="text" name="name" required placeholder="Umar Ali">
+                    </div>
+                    <div class="form-group">
+                        <label>Tareekh-e-Paidaish (DOB)</label>
+                        <input type="date" name="dob" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" name="email" required placeholder="example@email.com">
+                    </div>
+                    <div class="form-group">
+                        <label>Phone Number</label>
+                        <input type="tel" name="phone" required placeholder="0300 1234567">
+                    </div>
+                    <div class="form-group">
+                        <label>Course Muntakhib Karein (Select Course)</label>
+                        <select class="course-select" name="course" required>
+                            <option value="" disabled selected>Course chunein...</option>
+                            <option value="Nazra Quran">Nazra Quran</option>
+                            <option value="Hifz Quran">Hifz Quran</option>
+                            <option value="Noorani Qaida">Noorani Qaida</option>
+                            <option value="Masnoon Duain">Masnoon Duain</option>
+                            <option value="Hadeesein">Hadeesein</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <button type="submit" class="btn btn-primary btn-secondary submit-btn">Dakhla Bhejein
+                            (Submit)</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
